@@ -22,6 +22,8 @@ export const NOINDEX_ROUTES: string[] = [
   "/sections",
   "/example-components",
   "/brand",
+  "/privacy-policy",
+  "/terms",
 ];
 
 export type Link = {
@@ -85,7 +87,7 @@ export const NAV_LINKS: Link[] = [
 ];
 
 /** Optional button at the end of the nav, e.g. "Call now" or "Get a quote". */
-export const NAV_CTA: Link | null = { label: "Call 828-424-5401", href: PHONE_HREF };
+export const NAV_CTA: Link | null = { label: `Call ${BUSINESS.phone}`, href: PHONE_HREF };
 
 /** Footer links. Defaults to the main navigation. */
 export const FOOTER_LINKS: Link[] = [
