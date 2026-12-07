@@ -229,6 +229,9 @@ for (const photo of groups.flatMap((g) => g.photos)) {
     color: var(--brand-300);
   }
   .ig-link {
+    /* Padded so the line is an easy tap on a phone (24px+). */
+    display: inline-block;
+    padding-block: 0.5rem;
     color: var(--brand-300);
     text-decoration: none;
     &:hover {
@@ -241,6 +244,20 @@ for (const photo of groups.flatMap((g) => g.photos)) {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 4px;
+  }
+  /* Phones: the thumbnails are small, so a smaller, tucked-in expand
+     icon covers less of each photo. */
+  @media (max-width: 40rem) {
+    .ig-grid .zoom-badge {
+      top: 0.25rem;
+      right: 0.25rem;
+      width: 1.375rem;
+      height: 1.375rem;
+      & svg {
+        width: 12px;
+        height: 12px;
+      }
+    }
   }
   .ig-tile {
     display: block;
