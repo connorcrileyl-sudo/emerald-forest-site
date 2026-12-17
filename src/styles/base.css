@@ -65,7 +65,9 @@
 
   /* Max width */
   --max-width-small: 70rem;
-  --max-width-main: calc(var(--viewport-max) / 16 * 1rem);
+  /* Content column cap, about 1200px at a 1440 screen (was the full
+     1440, which left only 48px side margins). */
+  --max-width-main: 75rem;
   --max-width-full: 100%;
 
   /* Nav. Taller from 1024px, where the logo is 20% bigger (Nav.astro). */
