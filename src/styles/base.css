@@ -75,6 +75,11 @@
   @media (width >= 64rem) {
     --nav-height: 10.5rem;
   }
+  /* Short laptop windows: slimmer bar and logo, so the hero fits. */
+  @media (width >= 64rem) and (height < 52rem) {
+    --nav-height: 7.5rem;
+    --logo-width-nav: 5.5rem;
+  }
 
   /* Typography styles */
   --display: clamp(var(--display-min) / 16 * 1rem, ((var(--display-min) - ((var(--display-max) - var(--display-min)) / (var(--viewport-max) - var(--viewport-min)) * var(--viewport-min))) / 16 * 1rem + ((var(--display-max) - var(--display-min)) / (var(--viewport-max) - var(--viewport-min))) * 100vw), var(--display-max) / 16 * 1rem);
@@ -246,6 +251,9 @@
   --section-space-nav-overlap: clamp(var(--section-space-nav-overlap-min) / 16 * 1rem, ((var(--section-space-nav-overlap-min) - ((var(--section-space-nav-overlap-max) - var(--section-space-nav-overlap-min)) / (var(--viewport-max) - var(--viewport-min)) * var(--viewport-min))) / 16 * 1rem + ((var(--section-space-nav-overlap-max) - var(--section-space-nav-overlap-min)) / (var(--viewport-max) - var(--viewport-min))) * 100vw), var(--section-space-nav-overlap-max) / 16 * 1rem);
   --section-space-nav-overlap-min: 154;
   --section-space-nav-overlap-max: 192;
+  @media (width >= 64rem) and (height < 52rem) {
+    --section-space-nav-overlap: 8.75rem;
+  }
 }
 
 /* Color themes */

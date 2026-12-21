@@ -88,7 +88,7 @@ const homeFaqs: FaqItem[] = [
           alt="Walnut spiral staircase seen from above, with hammered metal treads and turned balusters"
           loading="eager"
           fetchPriority="high"
-          sizes="(min-width: 90rem) 42rem, (min-width: 64rem) 46vw, 100vw"
+          sizes="(min-width: 90rem) 47rem, (min-width: 64rem) 50vw, 100vw"
         />
       </div>
     </ContentWrapper>
@@ -311,10 +311,12 @@ const homeFaqs: FaqItem[] = [
     margin-top: var(--space-8);
     gap: var(--space-4);
   }
-  /* Photo a touch smaller on desktop; full square, no crop. */
+  /* Desktop: fill the column, but stop where the photo would run off the
+     bottom of the window (never under 24rem). Full square, no crop. */
   .home-hero_layout .home-hero_photo {
     @media (width >= 64rem) {
-      width: 88%;
+      width: clamp(24rem, 100svh - var(--nav-height) - 2.25rem, 100%);
+      margin-inline-start: auto;
       align-self: center;
     }
   }
