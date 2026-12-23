@@ -19,7 +19,6 @@ import oakRail from "@/assets/images/oak-stair-handrail-detail.jpg";
 import oakNewel from "@/assets/images/oak-stair-newel-post.jpg";
 import spiralBalusters from "@/assets/images/spiral-staircase-walnut-balusters.jpg";
 import railingLanding from "@/assets/images/oak-stair-railing-black-iron-balusters-landing.jpg";
-import railingNewels from "@/assets/images/oak-box-newel-posts-iron-balusters-staircase.jpg";
 import railingEntrySteps from "@/assets/images/oak-newel-posts-and-treads-entry-steps.jpg";
 import railingUpstairs from "@/assets/images/oak-newel-posts-upstairs-landing-iron-balusters.jpg";
 import { PHONE_HREF } from "@/consts.ts";
@@ -112,6 +111,47 @@ const faqs: FaqItem[] = [
     </ContentWrapper>
   </Section>
 
+  <!-- Oak and iron -->
+  <Section>
+    <ContentWrapper variant="columns">
+      <Heading tag="h2" maxWidth={24}>Oak Rails with Iron Balusters</Heading>
+      <RichText maxWidth={54}>
+        <p>
+          Oak handrails and box newel posts look great with black iron
+          balusters, which give a lighter, more open look than solid wood.
+          We shape the oak parts in our shop and fit them around landings
+          and turns.
+        </p>
+      </RichText>
+      <Img
+        zoom
+        slot="column2"
+        src={railingLanding}
+        alt="Oak stair railing with box newel posts and black twisted iron balusters around a landing"
+      />
+    </ContentWrapper>
+  </Section>
+
+  <!-- Box newel posts -->
+  <Section class="section-alt">
+    <ContentWrapper variant="columns" reverse>
+      <Heading tag="h2" maxWidth={24}>Box Newel Posts</Heading>
+      <RichText maxWidth={54}>
+        <p>
+          Tall box newel posts anchor the start of a railing. We build
+          them in oak to suit your stairs, with the treads and handrail
+          to match.
+        </p>
+      </RichText>
+      <Img
+        zoom
+        slot="column2"
+        src={railingEntrySteps}
+        alt="Pair of tall oak box newel posts at the bottom of three oak-tread steps"
+      />
+    </ContentWrapper>
+  </Section>
+
   <!-- Spiral and curved -->
   <Section>
     <ContentWrapper variant="columns">
@@ -135,33 +175,24 @@ const faqs: FaqItem[] = [
     </ContentWrapper>
   </Section>
 
-  <!-- Gallery -->
+  <!-- Landings -->
   <Section class="section-alt">
-    <ContentWrapper>
-      <Heading tag="h2" maxWidth={24}>Recent Railings</Heading>
+    <ContentWrapper variant="columns" reverse>
+      <Heading tag="h2" maxWidth={24}>Landings and Stairwells</Heading>
+      <RichText maxWidth={54}>
+        <p>
+          A railing along an upstairs landing or open stairwell has to
+          run cleanly on from the stairs. We take our time measuring so
+          the handrail, posts and balusters line up.
+        </p>
+      </RichText>
+      <Img
+        zoom
+        slot="column2"
+        src={railingUpstairs}
+        alt="Oak newel posts and handrail with black iron balusters along an upstairs landing and stairwell"
+      />
     </ContentWrapper>
-    <Grid xsmall={2} large={2}>
-      <Card
-        variant="stacked"
-        image={railingLanding}
-        imageAlt="Oak stair railing with box newel posts and black twisted iron balusters around a landing"
-      />
-      <Card
-        variant="stacked"
-        image={railingNewels}
-        imageAlt="Oak box newel posts, handrails and black iron balusters with basket details on a turning staircase"
-      />
-      <Card
-        variant="stacked"
-        image={railingEntrySteps}
-        imageAlt="Pair of tall oak box newel posts at the bottom of three oak-tread steps"
-      />
-      <Card
-        variant="stacked"
-        image={railingUpstairs}
-        imageAlt="Oak newel posts and handrail with black iron balusters along an upstairs landing and stairwell"
-      />
-    </Grid>
   </Section>
 
   <!-- FAQ -->
