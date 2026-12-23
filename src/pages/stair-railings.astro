@@ -3,11 +3,13 @@ import Breadcrumbs from "@/components/content/Breadcrumbs.astro";
 import Layout from "@/layouts/BaseLayout.astro";
 import Section from "@/components/wrapper/Section.astro";
 import ContentWrapper from "@/components/wrapper/ContentWrapper.astro";
+import Grid from "@/components/wrapper/Grid.astro";
 import ButtonWrapper from "@/components/wrapper/ButtonWrapper.astro";
 import Heading from "@/components/typography/Heading.astro";
 import Paragraph from "@/components/typography/Paragraph.astro";
 import RichText from "@/components/typography/RichText.astro";
 import Button from "@/components/Button.astro";
+import Card from "@/components/item/Card.astro";
 import Img from "@/components/media/Img.astro";
 import Accordion from "@/components/interactive/Accordion.astro";
 import AccordionItem from "@/components/interactive/AccordionItem.astro";
@@ -16,6 +18,10 @@ import ServiceSchema from "@/components/content/ServiceSchema.astro";
 import oakRail from "@/assets/images/oak-stair-handrail-detail.jpg";
 import oakNewel from "@/assets/images/oak-stair-newel-post.jpg";
 import spiralBalusters from "@/assets/images/spiral-staircase-walnut-balusters.jpg";
+import railingLanding from "@/assets/images/oak-stair-railing-black-iron-balusters-landing.jpg";
+import railingNewels from "@/assets/images/oak-box-newel-posts-iron-balusters-staircase.jpg";
+import railingEntrySteps from "@/assets/images/oak-newel-posts-and-treads-entry-steps.jpg";
+import railingUpstairs from "@/assets/images/oak-newel-posts-upstairs-landing-iron-balusters.jpg";
 import { PHONE_HREF } from "@/consts.ts";
 import { TOWN_LIST, visibleFaqs, type FaqItem } from "@/utils/faq.ts";
 
@@ -129,8 +135,37 @@ const faqs: FaqItem[] = [
     </ContentWrapper>
   </Section>
 
-  <!-- FAQ -->
+  <!-- Gallery -->
   <Section class="section-alt">
+    <ContentWrapper>
+      <Heading tag="h2" maxWidth={24}>Recent Railings</Heading>
+    </ContentWrapper>
+    <Grid xsmall={2} large={2}>
+      <Card
+        variant="stacked"
+        image={railingLanding}
+        imageAlt="Oak stair railing with box newel posts and black twisted iron balusters around a landing"
+      />
+      <Card
+        variant="stacked"
+        image={railingNewels}
+        imageAlt="Oak box newel posts, handrails and black iron balusters with basket details on a turning staircase"
+      />
+      <Card
+        variant="stacked"
+        image={railingEntrySteps}
+        imageAlt="Pair of tall oak box newel posts at the bottom of three oak-tread steps"
+      />
+      <Card
+        variant="stacked"
+        image={railingUpstairs}
+        imageAlt="Oak newel posts and handrail with black iron balusters along an upstairs landing and stairwell"
+      />
+    </Grid>
+  </Section>
+
+  <!-- FAQ -->
+  <Section>
     <ContentWrapper variant="sticky-content">
       <Heading tag="h2" maxWidth={14}>Railing Questions</Heading>
       <Paragraph maxWidth={30}>
