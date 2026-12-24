@@ -16,6 +16,7 @@ import AccordionItem from "@/components/interactive/AccordionItem.astro";
 import RelatedServices from "@/components/content/RelatedServices.astro";
 import ServiceSchema from "@/components/content/ServiceSchema.astro";
 import mapleKitchen from "@/assets/images/maple-kitchen-cabinets-wide.jpg";
+import mapleKitchenRange from "@/assets/images/maple-kitchen-drawers-flush-pulls-beside-range.jpg";
 import kitchenDrawers from "@/assets/images/kitchen-cabinets-wood-drawers.jpg";
 import kitchenSink from "@/assets/images/kitchen-cabinets-copper-sink.jpg";
 import drawerBank from "@/assets/images/maple-kitchen-drawer-bank.jpg";
@@ -56,7 +57,7 @@ const faqs: FaqItem[] = [
     name="Custom Kitchens and Kitchen Cabinets"
     serviceType="Custom kitchen cabinets"
     description={description}
-    image={mapleKitchen}
+    image={mapleKitchenRange}
     faqs={faqs}
   />
 
@@ -78,8 +79,8 @@ const faqs: FaqItem[] = [
       <Img
         zoom
         slot="column2"
-        src={mapleKitchen}
-        alt="Maple kitchen with slab-front cabinets, a stainless range, green tile backsplash and a window over the counter"
+        src={mapleKitchenRange}
+        alt="Maple kitchen cabinets with slim metal pulls and a wood countertop built around a gas range, with a window beyond"
         loading="eager"
         fetchPriority="high"
         sizes="(min-width: 90rem) 42rem, (min-width: 64rem) 46vw, 100vw"
